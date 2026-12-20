@@ -1,25 +1,24 @@
-### Olá! Me chamo Daniel Pereira
+## Olá, eu sou o Daniel 👋
 
+Desenvolvedor **Fullstack** com 4 anos de experiência construindo e mantendo sistemas web em produção.
 
-- 🔭 Hoje estou trabalhando com Desenvolvimento Web
-- 🌱 Estudando Angular/Typescript
-- ✉ Contate-me no e-mail: danielsilva25@live.com
-<div align="center">
-  <a href="https://github.com/ZKros">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=zkros&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zkros&layout=compact&langs_count=7&theme=dark"/>
-</div>
-<div style="display: inline_block"><br>
-  <img align="center" alt="Daniel-Angular" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original.svg">
-    <img align="center" alt="Daniel-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Daniel-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Daniel-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Daniel-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-</div>
+Hoje atuo de ponta a ponta com **React + TypeScript**, cuido da fila de incidentes em produção e faço revisão de código do time. Antes disso, desenvolvi interfaces em **Angular** e backends em **Java/Kotlin**, incluindo relatórios exportáveis (Excel, CSV, PDF).
 
-##
- 
-<div> 
-  <a href="https://www.instagram.com/z.kros/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/daniel-pereira-4960621b3/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-</div>
+### 💼 Disponível para projetos freelance
+
+- 🛠️ **Correção de bugs e evolução** de sistemas React ou Angular já existentes, inclusive legados
+- 📊 **Sistemas internos e painéis administrativos** sob medida
+- 📄 **Relatórios exportáveis** (Excel, CSV, PDF) e **integrações com APIs**
+
+Escopo claro antes de começar, entregas parciais e código fácil de manter.
+
+### 🧰 Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,angular,ts,js,html,css,sass,nodejs,java,kotlin,spring,postgres,redis,docker,kafka,git&perline=8" alt="Stack" />
+</p>
+
+### 📫 Contato
+
+<a href="https://www.linkedin.com/in/daniel-pereira-live" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:danielsilva25@live.com"><img src="https://img.shields.io/badge/E--mail-danielsilva25@live.com-D14836?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="E-mail"></a>
