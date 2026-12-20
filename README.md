@@ -14,6 +14,8 @@ Escopo claro antes de começar, entregas parciais e código fácil de manter.
 
 ### 🚀 Projetos em destaque
 
+**[Agendamento online para barbearias e salões](https://github.com/ZKros/agenda-barbearia)**: o cliente escolhe serviço, profissional e horário sem criar conta, e a equipe acompanha a agenda do dia. O agendamento duplo é barrado no próprio banco e isso é testado com requisições simultâneas. Kotlin, Spring Boot, PostgreSQL e React. **[Ver demonstração →](https://zkros.github.io/agenda-barbearia/)**
+
 **[Painel de Pedidos e Estoque](https://github.com/ZKros/painel-estoque)**: sistema administrativo com dashboard de vendas, pedidos com controle de estoque e relatórios em Excel, CSV e PDF. React, TypeScript, NestJS, Prisma e PostgreSQL. **[Ver demonstração →](https://zkros.github.io/painel-estoque/)**
 
 **[Modal reutilizável para Angular](https://github.com/ZKros/modal-reutilizavel)**: componente acessível com animação, retorno de dados ao fechar e modais empilhados, feito com `<dialog>` nativo, signals e testes. Angular 22 e TypeScript. **[Ver demonstração →](https://zkros.github.io/modal-reutilizavel/)**
