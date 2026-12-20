@@ -12,9 +12,11 @@ Hoje atuo de ponta a ponta com **React + TypeScript**, cuido da fila de incident
 
 Escopo claro antes de começar, entregas parciais e código fácil de manter.
 
-### 🚀 Projeto em destaque
+### 🚀 Projetos em destaque
 
 **[Painel de Pedidos e Estoque](https://github.com/ZKros/painel-estoque)**: sistema administrativo com dashboard de vendas, pedidos com controle de estoque e relatórios em Excel, CSV e PDF. React, TypeScript, NestJS, Prisma e PostgreSQL. **[Ver demonstração →](https://zkros.github.io/painel-estoque/)**
+
+**[Modal reutilizável para Angular](https://github.com/ZKros/modal-reutilizavel)**: componente acessível com animação, retorno de dados ao fechar e modais empilhados, feito com `<dialog>` nativo, signals e testes. Angular 22 e TypeScript. **[Ver demonstração →](https://zkros.github.io/modal-reutilizavel/)**
 
 ### 🧰 Stack
 
