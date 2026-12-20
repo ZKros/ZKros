@@ -20,5 +20,7 @@ Escopo claro antes de começar, entregas parciais e código fácil de manter.
 
 ### 📫 Contato
 
+🌐 **Site e currículo (PT/EN):** [zkros.github.io](https://zkros.github.io)
+
 <a href="https://www.linkedin.com/in/daniel-pereira-live" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:danielsilva25@live.com"><img src="https://img.shields.io/badge/E--mail-danielsilva25@live.com-D14836?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="E-mail"></a>
