@@ -1,11 +1,12 @@
 ## Olá, eu sou o Daniel 👋
 
-Desenvolvedor **Fullstack** com 4 anos de experiência construindo e mantendo sistemas web em produção.
+Desenvolvedor **Fullstack com foco em backend**, com 4 anos de experiência construindo e mantendo sistemas web em produção.
 
-Hoje atuo de ponta a ponta com **React + TypeScript**, cuido da fila de incidentes em produção e faço revisão de código do time. Antes disso, desenvolvi interfaces em **Angular** e backends em **Java/Kotlin**, incluindo relatórios exportáveis (Excel, CSV, PDF).
+Hoje trabalho com **Node.js, NestJS e TypeScript** numa plataforma de pagamentos com microsserviços: integrações com APIs externas, conciliação financeira e processamento confiável com filas, retentativas, Redis e Kafka. Antes disso, desenvolvi backends em **Java e Kotlin com Spring Boot** e interfaces em **Angular**, incluindo relatórios exportáveis (Excel, CSV e PDF). No front-end, também trabalho com **React**.
 
 ### 💼 Disponível para projetos freelance
 
+- ⚙️ **APIs e backends** em Node.js/NestJS ou Kotlin/Spring Boot, com PostgreSQL
 - 🛠️ **Correção de bugs e evolução** de sistemas React ou Angular já existentes, inclusive legados
 - 📊 **Sistemas internos e painéis administrativos** sob medida
 - 📄 **Relatórios exportáveis** (Excel, CSV, PDF) e **integrações com APIs**
@@ -23,7 +24,7 @@ Escopo claro antes de começar, entregas parciais e código fácil de manter.
 ### 🧰 Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,angular,ts,js,html,css,sass,nodejs,java,kotlin,spring,postgres,redis,docker,kafka,git&perline=8" alt="Stack" />
+  <img src="https://skillicons.dev/icons?i=react,angular,ts,js,html,css,sass,nodejs,nestjs,java,kotlin,spring,postgres,redis,docker,kafka,git&perline=8" alt="Stack" />
 </p>
 
 ### 📫 Contato
