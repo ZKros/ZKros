@@ -15,6 +15,8 @@ Escopo claro antes de começar, entregas parciais e código fácil de manter.
 
 ### 🚀 Projetos em destaque
 
+**[Gateway de pagamentos (simulador)](https://github.com/ZKros/gateway-pagamentos)**: microsserviços que recebem a cobrança, aprovam ou recusam, lançam no livro-caixa e avisam a loja por webhook assinado. Continua funcionando quando o Kafka, o Redis ou a loja caem, sem perder nem duplicar cobranças. Java 25, Spring Boot, Kafka, Redis, PostgreSQL, React e Grafana. **[Ver arquitetura →](https://github.com/ZKros/gateway-pagamentos/blob/main/docs/arquitetura.md)**
+
 **[Agendamento online para barbearias e salões](https://github.com/ZKros/agenda-barbearia)**: o cliente escolhe serviço, profissional e horário sem criar conta, e a equipe acompanha a agenda do dia. O agendamento duplo é barrado no próprio banco e isso é testado com requisições simultâneas. Kotlin, Spring Boot, PostgreSQL e React. **[Ver demonstração →](https://zkros.github.io/agenda-barbearia/)**
 
 **[Painel de Pedidos e Estoque](https://github.com/ZKros/painel-estoque)**: sistema administrativo com dashboard de vendas, pedidos com controle de estoque e relatórios em Excel, CSV e PDF. React, TypeScript, NestJS, Prisma e PostgreSQL. **[Ver demonstração →](https://zkros.github.io/painel-estoque/)**
